@@ -23,5 +23,4 @@ I am an aspiring AI/ML developer interested in building intelligent systems usin
 I enjoy working on real-world problems and continuously improving my skills in AI and machine learning.
 
 ## Contact
-LinkedIn: (add later)  
-Portfolio: (add later)
+LinkedIn: https://www.linkedin.com/in/damini-tomer-473aab31b
