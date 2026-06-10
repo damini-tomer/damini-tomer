@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Damini
 
-<!--
-**damini-tomer/damini-tomer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring AI/ML developer interested in building intelligent systems using data and machine learning techniques.
 
-Here are some ideas to get you started:
+## Skills
+- Python  
+- Machine Learning  
+- Deep Learning  
+- LangChain  
+- Retrieval-Augmented Generation (RAG)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Artificial Intelligence  
+- Machine Learning  
+- Deep Learning Applications  
+
+## Currently Learning
+- Advanced AI concepts  
+- Large Language Models (LLMs)  
+- RAG systems  
+
+## About Me
+I enjoy working on real-world problems and continuously improving my skills in AI and machine learning.
+
+## Contact
+LinkedIn: (add later)  
+Portfolio: (add later)
